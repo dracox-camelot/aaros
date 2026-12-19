@@ -1,4 +1,4 @@
-# AAROS Development Docs · AAROS 开发文档
+# AAROS 开发文档 · AAROS Development Docs
 
 **AAROS**（**A**da × **A**ssembly × **R**ust OS）是 DracoKN 裸机内核之上的实验性发行版。
 三语言不是拼盘：汇编起栈、Rust 进内核、Ada 跑计算，调用链层层咬合。
@@ -21,6 +21,8 @@ Ada does the computation — the call chain interlocks layer by layer.
 | [BUILD_AND_FUTURE.md](BUILD_AND_FUTURE.md) | 完整技术书：三语言职责边界、x86ify 转译器、调用约定桥接、内存布局、前景<br>The full technical book: language boundaries, the x86ify translator, calling-convention bridging, memory layout, outlook |
 | [DUAL_MODE.md](DUAL_MODE.md) | 双形态：standalone 与 coop 两种内核包<br>Dual mode: standalone and coop kernel builds |
 | [docs/VENTOY.md](docs/VENTOY.md) | 用 Ventoy 启动 ISO 的方法<br>How to boot the ISO with Ventoy |
+| [docs/OFFLINE_BUILD.md](docs/OFFLINE_BUILD.md) | 离线安装包构建：Live ISO、工具盘、源码包、UEFI 引导器、六平台包<br>Offline package build: Live ISO, tools disc, source bundles, UEFI loader, six-platform bundles |
+| [docs/DESKTOP.md](docs/DESKTOP.md) | 桌面环境：特点、认证链、HTML 声明、开发步骤、渲染后端<br>Desktop environment: features, auth chain, HTML declarations, dev steps, rendering backend |
 
 ---
 
