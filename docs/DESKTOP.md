@@ -97,3 +97,15 @@ The `.1` line must **fall back cleanly to the CLI**: graphics failure must not b
 - 命令 Command：`dra ins-desktop` / `dra rollback-desktop`（Draco Star 4.1.0+）
 - UEFI kiosk：`boot/efi/kiosk.c`、`boot/efi/desktop.c`、`scripts/aaros-desktop.sh`
 - 网页页面 Web pages：`web/aaros-terminal.html`、`web/aaros-dillo.html`、`web/index.html`
+
+## 9. 已落地的驱动与渲染（2026-12-19）· Shipped drivers & renderer
+
+- **网卡驱动** `kernel/drivers/nic.rs`：PCI 扫描（e1000 / RTL8139 / NE2000），e1000 读 BAR0 `0x5400/0x5404` 的 MAC
+- **键盘驱动** `kernel/drivers/kbd.rs`：PS/2 8042 扫描码 Set 1，`Ctrl+Space` 中英切换，GBK 中文布局表
+- **UEFI KIOSK** `boot/efi/kiosk.c`：读 `\boot\aaros.html` → 剥 HTML → GOP framebuffer 1280×800 文本骨架
+- **引导链** `boot/efi/desktop.c`：读 `\EFI\AAROS\KIOSK.EFI` 字节 → `LoadImage(SourceBuffer)` → `StartImage`
+
+**NIC driver** `kernel/drivers/nic.rs`: PCI scan (e1000 / RTL8139 / NE2000); e1000 reads MAC from BAR0 `0x5400/0x5404`.
+**Keyboard driver** `kernel/drivers/kbd.rs`: PS/2 8042 scancode Set 1, `Ctrl+Space` CN/EN toggle, GBK CJK layout table.
+**UEFI KIOSK** `boot/efi/kiosk.c`: reads `\boot\aaros.html`, strips HTML, draws a text skeleton into a 1280×800 GOP framebuffer.
+**Boot chain** `boot/efi/desktop.c`: reads `\EFI\AAROS\KIOSK.EFI` bytes → `LoadImage(SourceBuffer)` → `StartImage`.
