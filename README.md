@@ -24,6 +24,8 @@ Ada does the computation — the call chain interlocks layer by layer.
 | [docs/OFFLINE_BUILD.md](docs/OFFLINE_BUILD.md) | 离线安装包构建：Live ISO、工具盘、源码包、UEFI 引导器、六平台包<br>Offline package build: Live ISO, tools disc, source bundles, UEFI loader, six-platform bundles |
 | [docs/DESKTOP.md](docs/DESKTOP.md) | 桌面环境：特点、认证链、HTML 声明、开发步骤、渲染后端<br>Desktop environment: features, auth chain, HTML declarations, dev steps, rendering backend |
 
+| 2026-12-19 | 网卡（e1000/RTL8139/NE2000）与键盘（PS/2，中文布局）驱动落地；KIOSK HTML 渲染器重写 |
+
 ---
 
 ## 一句话看懂 / In one picture
