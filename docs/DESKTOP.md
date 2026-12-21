@@ -3,6 +3,9 @@
 AAROS 的桌面不是一个固定的图形栈，而是**一份可替换的 HTML**：换桌面 = 换一个文件。
 The AAROS desktop is not a fixed graphics stack but **a replaceable HTML document**: changing desktops = swapping one file.
 
+> 📖 想直接动手写一份标准桌面？看 **[HTML_DESKTOP_GUIDE.md](HTML_DESKTOP_GUIDE.md)**（手把手教程）。
+> Want to build one? See **[HTML_DESKTOP_GUIDE.md](HTML_DESKTOP_GUIDE.md)** (hands-on guide).
+
 ---
 
 ## 1. 特点 · Features

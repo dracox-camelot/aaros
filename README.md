@@ -23,6 +23,7 @@ Ada does the computation — the call chain interlocks layer by layer.
 | [docs/VENTOY.md](docs/VENTOY.md) | 用 Ventoy 启动 ISO 的方法<br>How to boot the ISO with Ventoy |
 | [docs/OFFLINE_BUILD.md](docs/OFFLINE_BUILD.md) | 离线安装包构建：Live ISO、工具盘、源码包、UEFI 引导器、六平台包<br>Offline package build: Live ISO, tools disc, source bundles, UEFI loader, six-platform bundles |
 | [docs/DESKTOP.md](docs/DESKTOP.md) | 桌面环境：特点、认证链、HTML 声明、开发步骤、渲染后端<br>Desktop environment: features, auth chain, HTML declarations, dev steps, rendering backend |
+| [docs/HTML_DESKTOP_GUIDE.md](docs/HTML_DESKTOP_GUIDE.md) | **手把手：做一个标准的 AAROS HTML 桌面**（三层渲染、骨架、三主题、内核控制面、合成、ISO、验证、坑）<br>**Hands-on: build a standard AAROS HTML desktop** (three renderers, skeleton, themes, kernel control surface, build, ISO, verify, pitfalls) |
 
 | 2026-12-19 | 网卡（e1000/RTL8139/NE2000）与键盘（PS/2，中文布局）驱动落地；KIOSK HTML 渲染器重写 |
 
